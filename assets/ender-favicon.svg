@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 56 400 400" width="256" height="256" role="img" aria-label="ENDER">
+  <g stroke-linejoin="round">
+    <polygon fill="#4a8bef" points="194,121 174,204 91,204"/>
+    <polygon fill="#2f6fd6" points="194,121 256,204 174,204"/>
+    <polygon fill="#7db2ff" points="194,121 318,121 256,204"/>
+    <polygon fill="#2f6fd6" points="318,121 338,204 256,204"/>
+    <polygon fill="#1e54b0" points="318,121 421,204 338,204"/>
+    <polygon fill="#1e54b0" points="91,204 174,204 256,389"/>
+    <polygon fill="#2f6fd6" points="174,204 256,204 256,389"/>
+    <polygon fill="#1a4a9e" points="256,204 338,204 256,389"/>
+    <polygon fill="#12387d" points="338,204 421,204 256,389"/>
+  </g>
+  <g fill="none" stroke="#a9c6f5" stroke-opacity=".75" stroke-width="3" stroke-linecap="round">
+    <path d="M91 204H421M194 121L174 204L256 389L338 204L318 121M194 121L256 204L318 121M256 204V389"/>
+  </g>
+</svg>
